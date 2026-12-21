@@ -1,0 +1,42 @@
+.contacts .location-heading a:is(.map-route, .taxi-go) {
+  min-height: 50px;
+  line-height: 1.3;
+  text-align: center;
+  white-space: normal;
+}
+
+.contacts .location-heading .taxi-go::before {
+  flex: 0 0 7px;
+}
+
+.contacts .location-heading a:is(.map-route, .taxi-go):focus-visible {
+  outline: 2px solid #dec56a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 40rem) {
+  .contacts .location-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .contacts .location-heading h3 {
+    grid-column: 1 / -1;
+    width: auto;
+    margin: 0 0 4px;
+  }
+
+  .contacts .location-heading a:is(.map-route, .taxi-go) {
+    align-self: stretch;
+    min-width: 0;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 22.5rem) {
+  .contacts .location-heading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
